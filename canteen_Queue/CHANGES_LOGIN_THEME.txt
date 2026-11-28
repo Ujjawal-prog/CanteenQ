@@ -1,0 +1,22 @@
+CanteenQ update
+===============
+
+Changes made:
+- Added separate Student and Staff login portal selection on the existing login screen.
+- Student registration remains available only in Student mode.
+- Staff mode is sign-in only; no public staff registration was added.
+- Login portal role is validated on the backend before issuing a session.
+- Staff portal accepts staff and admin accounts; student accounts are rejected there.
+- Added a shared ThemeProvider so the light/dark preference is available before and after login.
+- Added a light/dark toggle to the login screen and retained the in-app theme toggle.
+- Added dark-mode styling for login and more application surfaces.
+- Existing Student Portal source and data models were otherwise preserved.
+
+Security:
+- The supplied archive contained server/.env. It has intentionally NOT been included in this output ZIP.
+- Copy your own server/.env into the extracted server folder locally. Do not upload or share it.
+- server/.env.example is included as a template.
+
+Run:
+1. cd server && npm install && npm run dev
+2. In another terminal: cd client && npm install && npm run dev
